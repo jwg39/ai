@@ -25,10 +25,10 @@ dev = [
 ]
 
 [project.scripts]
-stockai = "stockai.cli:main"
+stockai = "stockai:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.setuptools]
+py-modules = ["stockai"]
 
 [tool.ruff]
 line-length = 100
@@ -41,8 +41,7 @@ ignore = ["B008"]
 
 [tool.mypy]
 python_version = "3.12"
-packages = ["stockai"]
-mypy_path = "src"
+files = ["stockai.py"]
 ignore_missing_imports = true
 warn_unused_ignores = false
 disallow_untyped_defs = false

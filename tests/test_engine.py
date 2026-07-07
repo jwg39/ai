@@ -1,10 +1,8 @@
 from __future__ import annotations
 
 import pytest
-
-from stockai import cli
-from stockai.data import Fundamentals, synthetic_prices
-from stockai.engine import predict
+import stockai as cli
+from stockai import Fundamentals, predict, synthetic_prices
 
 
 def test_predict_uptrend_is_bullish(uptrend_df):

@@ -1,8 +1,7 @@
 from __future__ import annotations
 
 import pytest
-
-from stockai.strategy import check_diversification, dollar_cost_average, plan_position
+from stockai import check_diversification, dollar_cost_average, plan_position
 
 
 def test_dca_accumulates_shares():

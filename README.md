@@ -92,18 +92,21 @@ level, reflecting the playbook note that candles matter most at those levels.
 `confidence` scales with how much corroborating data is available (fundamentals
 present, ≥200 bars for the 200-day MA, detected patterns, etc.).
 
-## Package layout
+## Layout
+
+Everything lives in a single module, `stockai.py`, organized into clearly
+banner-separated sections:
 
 ```
-src/stockai/
-  data.py          # OHLCV + fundamentals; pluggable source (yfinance) + offline synthetic data
-  fundamentals.py  # P/E, revenue growth, EPS, FCF, D/E, ROE scoring -> quality score
-  indicators.py    # SMA/EMA, RSI, MACD, VWAP, ATR, volume ratio, latest-bar snapshot
-  patterns.py      # swing pivots, support/resistance, chart-pattern detectors
-  candlesticks.py  # single/two/three-bar candlestick detectors
-  strategy.py      # DCA, diversification check, risk-managed position sizing
-  engine.py        # weighted ensemble -> Prediction with per-signal contributions
-  cli.py           # `stockai analyze` / `stockai size`
+stockai.py
+  # data          -> OHLCV + fundamentals; pluggable source (yfinance) + offline synthetic data
+  # fundamentals  -> P/E, revenue growth, EPS, FCF, D/E, ROE scoring -> quality score
+  # indicators    -> SMA/EMA, RSI, MACD, VWAP, ATR, volume ratio, latest-bar snapshot
+  # candlesticks  -> single/two/three-bar candlestick detectors
+  # patterns      -> swing pivots, support/resistance, chart-pattern detectors
+  # strategy      -> DCA, diversification check, risk-managed position sizing
+  # engine        -> weighted ensemble -> Prediction with per-signal contributions
+  # cli           -> `stockai analyze` / `stockai size`
 ```
 
 ## Development

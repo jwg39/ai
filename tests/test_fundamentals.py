@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from stockai.data import Fundamentals
-from stockai.fundamentals import analyze_fundamentals, score_pe, score_roe
+from stockai import Fundamentals, analyze_fundamentals, score_pe, score_roe
 
 
 def test_score_pe_monotonic():

@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
-
-from stockai import candlesticks, patterns
+import stockai as candlesticks
+import stockai as patterns
 
 
 def _df(close: np.ndarray) -> pd.DataFrame:

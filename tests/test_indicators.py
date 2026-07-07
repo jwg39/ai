@@ -2,8 +2,7 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
-
-from stockai import indicators
+import stockai as indicators
 
 
 def test_sma_ema_basic():
